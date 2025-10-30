@@ -1,18 +1,24 @@
 {
   "name": "url-shortener",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "type": "module",
+  "type": "commonjs",
+  "main": "dist/server.js",
+  "license": "MIT",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node --env-file=.env --watch server.js"
+    "build": "tsc",
+    "start": "node \"dist\\Url-Shortener-main\\server.js\"",
+    "dev": "tsc && node dist/server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
-    "expres": "^0.0.5",
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "sequelize": "^6.0.0",
+    "mysql2": "^3.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "@types/express": "^5.0.0",
+    "@types/sequelize": "^4.28.0"
   }
 }
